@@ -1,7 +1,7 @@
 """
 Admin / service ingest endpoints for PDF → `report_chunks`.
 
-See docs/pdf-ingest-rag-pipeline.md and docs/fastapi-rag-railway-plan.md.
+See docs/features/pdf-ingest-rag-pipeline.md and docs/deployment/fastapi-rag-railway-plan.md.
 """
 
 from __future__ import annotations
