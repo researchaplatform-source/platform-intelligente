@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/__ai/:path*",
-      "destination": "https://platformeintellegente-production.up.railway.app/:path*"
+      "destination": "https://platform-intelligente-production.up.railway.app/:path*"
     },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
